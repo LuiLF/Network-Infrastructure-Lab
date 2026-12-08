@@ -1,0 +1,24 @@
+
+# Network Infrastructure Lab
+
+Projeto de estudo prático de infraestrutura de redes utilizando Cisco Packet Tracer, com foco em fundamentos de redes, configuração de dispositivos e troubleshooting.
+
+## Ambiente
+
+- Cisco Packet Tracer
+- Cisco IOS
+- Windows 10
+
+## Laboratórios
+
+| Laboratório | Conceitos explorados | Status |
+|---|---|---|
+| [01 — Local Network](labs/01-local-network/) | IPv4, sub-redes, conectividade local e troubleshooting | Concluído |
+
+## Metodologia
+
+- Construção gradual de topologias de rede.
+- Configuração manual dos dispositivos.
+- Simulação e diagnóstico de falhas.
+- Validação da conectividade e dos serviços.
+- Documentação das implementações e dos conhecimentos adquiridos.
