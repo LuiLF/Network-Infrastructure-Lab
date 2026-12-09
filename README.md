@@ -15,6 +15,7 @@ Projeto de estudo prático de infraestrutura de redes utilizando Cisco Packet Tr
 |---|---|---|
 | [01 — Local Network](labs/01-local-network/) | IPv4, sub-redes, conectividade local e troubleshooting | Concluído |
 | [02 — IPv4 Subnetting](labs/02-ipv4-subnetting/) | Binário, CIDR, máscaras, dimensionamento de sub-redes e troubleshooting | Concluído |
+| [03 — Switching e ARP](labs/03-switching-arp/) | Endereçamento MAC, switching, ARP, ICMP, flooding e encapsulamento | Concluído |
 
 ## Metodologia
 
