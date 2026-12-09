@@ -47,6 +47,8 @@ Durante a simulação, foi possível observar o envio de uma solicitação ARP u
 
 ![ARP Request](screenshots/arp-request.png)
 
+![Distribuição do ARP Request](screenshots/arp-broadcast.png)
+
 ![ARP Reply](screenshots/arp-reply.png)
 
 ### Comunicação ICMP
