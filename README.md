@@ -18,6 +18,7 @@ Projeto de estudo prático de infraestrutura de redes utilizando Cisco Packet Tr
 | [03 — Switching e ARP](labs/03-switching-arp/) | Endereçamento MAC, switching, ARP, ICMP, flooding e encapsulamento | Concluído |
 | [04 — Gateway e Roteamento](labs/04-gateway-routing/) | Gateway padrão, roteamento IPv4, rotas conectadas e locais, TTL e troubleshooting | Concluído |
 | [05 — DHCP e DNS](labs/05-dhcp-dns/) | DHCP, DORA, APIPA, DNS, resolução de nomes e troubleshooting | Concluído |
+| [06 — VLANs](labs/06-vlans/) | VLANs, Access Ports, segmentação lógica, domínios de broadcast e troubleshooting | Concluído |
 
 ## Metodologia
 
