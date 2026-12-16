@@ -19,6 +19,7 @@ Projeto de estudo prático de infraestrutura de redes utilizando Cisco Packet Tr
 | [04 — Gateway e Roteamento](labs/04-gateway-routing/) | Gateway padrão, roteamento IPv4, rotas conectadas e locais, TTL e troubleshooting | Concluído |
 | [05 — DHCP e DNS](labs/05-dhcp-dns/) | DHCP, DORA, APIPA, DNS, resolução de nomes e troubleshooting | Concluído |
 | [06 — VLANs](labs/06-vlans/) | VLANs, Access Ports, segmentação lógica, domínios de broadcast e troubleshooting | Concluído |
+| [07 — VLAN Trunking](labs/07-vlan-trunking) | Trunking, IEEE 802.1Q, tagging, portas access e trunk e troubleshooting | Concluído |
 
 ## Metodologia
 
