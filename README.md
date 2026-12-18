@@ -20,6 +20,7 @@ Projeto de estudo prático de infraestrutura de redes utilizando Cisco Packet Tr
 | [05 — DHCP e DNS](labs/05-dhcp-dns/) | DHCP, DORA, APIPA, DNS, resolução de nomes e troubleshooting | Concluído |
 | [06 — VLANs](labs/06-vlans/) | VLANs, Access Ports, segmentação lógica, domínios de broadcast e troubleshooting | Concluído |
 | [07 — VLAN Trunking](labs/07-vlan-trunking) | Trunking, IEEE 802.1Q, tagging, portas access e trunk e troubleshooting | Concluído |
+| [08 — Inter-VLAN Routing](labs/08-inter-vlan-routing) | Router-on-a-Stick, subinterfaces, IEEE 802.1Q, roteamento entre VLANs e troubleshooting | Concluído |
 
 ## Metodologia
 
